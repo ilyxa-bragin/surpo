@@ -1,1 +1,3 @@
 Версия из main 
+Версия из feature-conflict 
+Итоговая версия: main + feature-conflict
